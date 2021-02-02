@@ -1,9 +1,6 @@
-# Revtel Server Env Setup Commands
-
-
 ## ubuntu
 
-```
+```zsh
 apt update 
 
 apt install git zsh vim universal-ctags \
@@ -33,7 +30,7 @@ zsh
 
 ## amzn 
 
-```
+```zsh
 yum install -y ncurses-devel ruby ruby-devel lua lua-devel luajit \
 luajit-devel ctags git python python-devel \
 python3 python3-devel tcl-devel \
